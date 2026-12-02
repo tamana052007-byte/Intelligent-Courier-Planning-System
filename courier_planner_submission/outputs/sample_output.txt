@@ -1,0 +1,27 @@
+\n================================================================
+             INTELLIGENT COURIER PLANNING SYSTEM
+================================================================
+\n1. PARCEL PRIORITIZATION (deadline, priority)
+  P103 | deadline=7     | priority=4 | weight=5 | value=70 | destination=C
+  P101 | deadline=9     | priority=5 | weight=6 | value=90 | destination=A
+  P105 | deadline=10    | priority=5 | weight=7 | value=95 | destination=E
+  P102 | deadline=12    | priority=3 | weight=4 | value=55 | destination=B
+  P106 | deadline=14    | priority=1 | weight=2 | value=20 | destination=B
+  P104 | deadline=16    | priority=2 | weight=3 | value=35 | destination=D
+\n2. PACKING PLAN (vehicle capacity: 15)
+  Selected: P103, P101, P102
+  Total weight: 15 / 15
+  Total value : 215
+  DP optimum  : 215
+\n3. DELIVERY ROUTE (nearest-neighbor approximation)
+  Route: DEPOT -> A -> B -> C -> DEPOT
+  DEPOT -> A: 4.0 km via DEPOT -> A
+  A -> B: 3.0 km via A -> B
+  B -> C: 2.0 km via B -> C
+  C -> DEPOT: 7.0 km via C -> DEPOT
+  Total tour distance: 16.0 km
+\n4. COMPONENT RUNTIME
+  Sorting     : 0.0128 ms
+  Knapsack    : 0.0233 ms
+  Routing     : 0.1280 ms
+================================================================

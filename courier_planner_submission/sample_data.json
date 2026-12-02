@@ -1,0 +1,131 @@
+{
+  "depot": "DEPOT",
+  "vehicle_capacity": 15,
+  "parcels": [
+    {
+      "id": "P101",
+      "deadline": 9,
+      "priority": 5,
+      "weight": 6,
+      "value": 90,
+      "destination": "A"
+    },
+    {
+      "id": "P102",
+      "deadline": 12,
+      "priority": 3,
+      "weight": 4,
+      "value": 55,
+      "destination": "B"
+    },
+    {
+      "id": "P103",
+      "deadline": 7,
+      "priority": 4,
+      "weight": 5,
+      "value": 70,
+      "destination": "C"
+    },
+    {
+      "id": "P104",
+      "deadline": 16,
+      "priority": 2,
+      "weight": 3,
+      "value": 35,
+      "destination": "D"
+    },
+    {
+      "id": "P105",
+      "deadline": 10,
+      "priority": 5,
+      "weight": 7,
+      "value": 95,
+      "destination": "E"
+    },
+    {
+      "id": "P106",
+      "deadline": 14,
+      "priority": 1,
+      "weight": 2,
+      "value": 20,
+      "destination": "B"
+    }
+  ],
+  "edges": [
+    [
+      "DEPOT",
+      "A",
+      4
+    ],
+    [
+      "DEPOT",
+      "B",
+      6
+    ],
+    [
+      "DEPOT",
+      "C",
+      7
+    ],
+    [
+      "DEPOT",
+      "D",
+      9
+    ],
+    [
+      "DEPOT",
+      "E",
+      8
+    ],
+    [
+      "A",
+      "B",
+      3
+    ],
+    [
+      "A",
+      "C",
+      4
+    ],
+    [
+      "A",
+      "D",
+      8
+    ],
+    [
+      "A",
+      "E",
+      7
+    ],
+    [
+      "B",
+      "C",
+      2
+    ],
+    [
+      "B",
+      "D",
+      5
+    ],
+    [
+      "B",
+      "E",
+      6
+    ],
+    [
+      "C",
+      "D",
+      3
+    ],
+    [
+      "C",
+      "E",
+      5
+    ],
+    [
+      "D",
+      "E",
+      2
+    ]
+  ]
+}
